@@ -1,0 +1,56 @@
+name: Deploy PHP Application
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout do código
+        uses: actions/checkout@v4
+
+      - name: Configurar PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.4'
+
+      - name: Instalar dependências
+        run: |
+          if [ -f composer.json ]; then
+            composer install --no-dev --prefer-dist --no-interaction
+          fi
+
+      - name: Executar testes
+        run: |
+          echo "Executando testes..."
+          # php artisan test
+          # vendor/bin/phpunit
+
+      - name: Gerar artefato
+        run: |
+          tar -czf application.tar.gz .
+
+      - name: Copiar arquivos para o servidor
+        uses: appleboy/scp-action@v0.1.7
+        with:
+          host: ${{ secrets.SERVER_HOST }}
+          username: ${{ secrets.SERVER_USER }}
+          key: ${{ secrets.SERVER_SSH_KEY }}
+          source: "application.tar.gz"
+          target: "/tmp"
+
+      - name: Realizar deploy
+        uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.SERVER_HOST }}
+          username: ${{ secrets.SERVER_USER }}
+          key: ${{ secrets.SERVER_SSH_KEY }}
+          script: |
+            cd /var/www/app
+            tar -xzf /tmp/application.tar.gz
+            sudo systemctl reload php8.4-fpm
+            sudo systemctl reload nginx

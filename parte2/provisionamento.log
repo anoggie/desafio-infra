@@ -1,0 +1,57 @@
+[2026-06-16 15:44:27] ==========================================
+[2026-06-16 15:44:27] Iniciando criação de ambiente para domínio: anoggie.net
+[2026-06-16 15:44:27] Usuário gerado: anoggie_net
+[2026-06-16 15:44:27] Diretório home: /home/anoggie_net
+[2026-06-16 15:44:27] ==========================================
+[2026-06-16 15:44:27] Criando usuário anoggie_net...
+[2026-06-16 15:44:27] Usuário anoggie_net criado com sucesso.
+[2026-06-16 15:44:27] Criando estrutura de diretórios em /home/anoggie_net...
+[2026-06-16 15:44:27] Diretório criado: /home/anoggie_net/public_html
+[2026-06-16 15:44:27] Permissões aplicadas:
+[2026-06-16 15:44:27]   /home/anoggie_net (711) - anoggie_net:anoggie_net
+[2026-06-16 15:44:27]   /home/anoggie_net/public_html (755) - anoggie_net:anoggie_net
+[2026-06-16 15:44:27] Criando index.php de exemplo...
+[2026-06-16 15:44:27] index.php criado com sucesso.
+[2026-06-16 15:44:27] Gerando virtual host para anoggie.net...
+[2026-06-16 15:44:27] Arquivo /etc/nginx/sites-available/anoggie.net.conf criado com sucesso.
+[2026-06-16 15:44:27] Ativando virtual host (criando link simbólico)...
+[2026-06-16 15:44:27] Link simbólico criado: /etc/nginx/sites-enabled/anoggie.net.conf -> /etc/nginx/sites-available/anoggie.net.conf
+[2026-06-16 15:44:27] Validando configuração do Nginx...
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+[2026-06-16 15:44:27] Configuração válida. Recarregando Nginx...
+[2026-06-16 15:44:27] Nginx recarregado com sucesso.
+[2026-06-16 15:44:27] ==========================================
+[2026-06-16 15:44:27] Ambiente para anoggie.net configurado com êxito!
+[2026-06-16 15:44:27] Resumo:
+[2026-06-16 15:44:27]   Usuário: anoggie_net
+[2026-06-16 15:44:27]   Home: /home/anoggie_net
+[2026-06-16 15:44:27]   Web root: /home/anoggie_net/public_html
+[2026-06-16 15:44:27]   Virtual host: /etc/nginx/sites-available/anoggie.net.conf
+[2026-06-16 15:44:27]   Log do Nginx: /var/log/nginx/access.log
+[2026-06-16 15:44:27]   Log de erro: /var/log/nginx/error.log
+[2026-06-16 15:44:27] ==========================================
+[2026-06-16 15:45:35] ==========================================
+[2026-06-16 15:45:35] Iniciando criação de ambiente para domínio: anoggie.net
+[2026-06-16 15:45:35] Usuário gerado: anoggie_net
+[2026-06-16 15:45:35] Diretório home: /home/anoggie_net
+[2026-06-16 15:45:35] ==========================================
+[2026-06-16 15:45:35] Usuário anoggie_net já existe. Pulando criação.
+[2026-06-16 15:45:35] Diretório /home/anoggie_net/public_html já existe. Pulando criação.
+[2026-06-16 15:45:35] Arquivo de configuração /etc/nginx/sites-available/anoggie.net.conf já existe. Pulando geração.
+[2026-06-16 15:45:35] Virtual host já está ativo (link simbólico existe).
+[2026-06-16 15:45:35] Validando configuração do Nginx...
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+[2026-06-16 15:45:35] Configuração válida. Recarregando Nginx...
+[2026-06-16 15:45:35] Nginx recarregado com sucesso.
+[2026-06-16 15:45:35] ==========================================
+[2026-06-16 15:45:35] Ambiente para anoggie.net configurado com êxito!
+[2026-06-16 15:45:35] Resumo:
+[2026-06-16 15:45:35]   Usuário: anoggie_net
+[2026-06-16 15:45:35]   Home: /home/anoggie_net
+[2026-06-16 15:45:35]   Web root: /home/anoggie_net/public_html
+[2026-06-16 15:45:35]   Virtual host: /etc/nginx/sites-available/anoggie.net.conf
+[2026-06-16 15:45:35]   Log do Nginx: /var/log/nginx/access.log
+[2026-06-16 15:45:35]   Log de erro: /var/log/nginx/error.log
+[2026-06-16 15:45:35] ==========================================

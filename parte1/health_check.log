@@ -1,0 +1,10 @@
+2026-06-15 21:54:26 - OK - Nginx respondeu HTTP 200
+2026-06-15 21:54:26 - OK - php8.4-fpm.service ativo
+2026-06-15 22:03:34 - OK - Nginx respondeu HTTP 200
+2026-06-15 22:03:34 - ALERTA - php8.4-fpm.service inativo
+2026-06-15 22:03:48 - ALERTA - Nginx está parado
+2026-06-15 22:03:48 - ALERTA - php8.4-fpm.service inativo
+2026-06-15 22:04:11 - ALERTA - Nginx está parado
+2026-06-15 22:04:11 - OK - php8.4-fpm.service ativo
+2026-06-15 22:04:40 - OK - Nginx respondeu HTTP 200
+2026-06-15 22:04:40 - OK - php8.4-fpm.service ativo
