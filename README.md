@@ -40,6 +40,14 @@ Na parte de Puppet, embora eu não possuísse experiência prévia com a ferrame
 * Execução de manifests
 * Teste prático de convergência e idempotência
 
+### Parte 4
+
+* Raciocínio em torno da análise de logs do Exim para identificação de falhas de entrega
+* Validação de registros DNS (SPF, DKIM, DMARC, PTR/rDNS)
+* Verificação de blacklists e reputação do IP
+* Diferenciação entre problemas de configuração e reputação
+* Estratégia de comunicação com cliente não técnico
+
 ### Diferencial A — Docker
 
 * Ambiente executado com Docker Compose
